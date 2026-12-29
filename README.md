@@ -11,52 +11,12 @@ strengthen the next. I want the work to be good *and* the economics to make
 sense, and I don't see those as in tension. A venture has to be worth building
 and worth the return it aims for.
 
-🌐 [landonboggs.com](https://landonboggs.com)
+🌐 [ME]([https://za.nder.click/])
 
 ## My firm
 
 **[BuyIt Ventures](https://buyitventures.com)**, an equity development firm
 with its own fund.
-
-The fund creates and funds new companies by partnering with technical experts
-in their field, from home services and food service to software and real
-estate. Operators who know and care stay at the helm, and the firm's resources
-handle everything else. Each company is scaled toward one of two outcomes: a
-future exit, or a long-haul investment in the core idea.
-
-### Fledge Software
-
-I co-founded Fledge in 2026 with Christian Arroyo. I handle product, design,
-operations and sales. None of it is generally available yet.
-
-| Product | What it is |
-| --- | --- |
-| **[Fledge App](https://FledgeSoftware.com)** | One app a small business runs on, made of modules. **Growth** comes first: automatic review requests, referral asks, rebook reminders and win-backs after every job. Nest, Connect, Desk, Rankings and Reach follow. |
-| **[Charter](https://charter.FledgeSoftware.com)** | Form a business and file its taxes without a lawyer or an accountant. |
-| **[Syrinx](https://github.com/Fledge-Software/Syrinx-app)** | A browser you can add plugins to. Written in Rust. Weekly preview builds for Windows 11. · [syrinxapp.dev](https://syrinxapp.dev) |
-
-## On the bench
-
-These are tools I built for myself first. The open-source ones are under the
-Mozilla Public License 2.0.
-
-| Project | What it is |
-| --- | --- |
-| **[landonboggs.com](https://landonboggs.com)** | My site. Next.js on Vercel, with my writing, my work and the principles behind it. |
-| **[Setup](https://landonboggs.com/setup)** | Pick from my Windows essentials and download one small installer. It fetches the latest version of each app from its publisher and installs your list. There's a Linux version too. |
-| **[zan-tailscale-server](https://github.com/ZanderOfficial/zan-tailscale-server)** | A private coding assistant. Local LLMs run on my desktop GPU, and nothing reaches them except my Tailscale network. I chat with it, or hand it a GitHub repo to code on in a fresh sandbox. |
-| **[zans-skills](https://github.com/ZanderOfficial/zans-skills)** | My Claude Code skills: `/bughunt`, `/issuecoder`, `/prreviewer`, `/prreviewall`, `/designflow` and `/planissues`, plus a scheduled routine that hands work between them. |
-| **[My Mutha Effin Finances](https://github.com/ZanderOfficial/my-mutha-effin-finances-public)** | A personal net-worth and spending tracker built on Plaid. You run your own copy on your own accounts, so I never hold anyone's data. |
-
-### Project Companies 
-
-The ventures I am working on.
-
-| | Company | Field | Status | What it is |
-| --- | --- | --- | --- | --- |
-| 01 | **[Goldenmind Productions](https://goldenmindproductions.com)** | Entertainment | Operating | Artist development, events, merchandise and social-media marketing. A full path for an independent artist to build. |
-| 02 | **[Vona Food](https://vonafood.com)** | Food | Operating | Never-frozen meal prep, plus limited private-event catering. |
-| 04 | **[Fledge Software](https://FledgeSoftware.com)** | Software | In development | A set of apps for one- to five-person service businesses. Each business picks the tools that are right for it. |
 
 ## Core values
 
@@ -85,7 +45,7 @@ specific about what you need. I read everything myself.
 
 | | |
 | --- | --- |
-| Website | [landonboggs.com](https://landonboggs.com) |
+| Website | [landonboggs.com](https://landonboggs.com) | (done atm)
 | Fledge | [landon@fledgesoftware.com](mailto:landon@fledgesoftware.com) |
 | Email | [hello@landonboggs.com](mailto:hello@landonboggs.com) |
 | Sponsor | [GitHub Sponsors](https://github.com/sponsors/ZanderOfficial) |
