@@ -23,13 +23,22 @@ Keep the main path obvious.
 - Name things for what they hold or do. No one-letter names outside a tiny closure: `tab` and `bookmark`, not `t` and `b`.
 - Name each step of a process, and report failures instead of swallowing them.
 
-## 2. Planning, issues and implementation
+## 2. Planning, issues, development, and implementation
 
 Work moves in order: plan, issues, implementation. Skip the plan and issues only for a change small enough to describe in one sentence.
 
 ### The Container
-You will develop in worktree within "containers", where your subagents aren't allowed to go outside of the bounds of the container, and guardrails.
+You will develop in worktree within "containers", where your subagents aren't allowed to go outside of the bounds of the container, and guardrails. These are walled development environments where you and/or subagents use samples to develop, and test before coming into a production environment.
 
+- Never create, modify, rename, move, or delete configuration or configuration-adjacent files without explicit permission from the user.
+- Never Push to main without explicit permission from the user.
+
+### Setting up New Repos
+
+- Follow common open-source file structuring, archeticture, and best practices for any given project. (If Applicable)
+- Pull a fresh copy of this AGENTS.md file into the new repo, and add the footer for orienting.
+- Setup branch protection on main. (default branch)
+- Repos delete head branches after merging with main.
 
 ### Plan
 
