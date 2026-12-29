@@ -11,7 +11,7 @@ strengthen the next. I want the work to be good *and* the economics to make
 sense, and I don't see those as in tension. A venture has to be worth building
 and worth the return it aims for.
 
-🌐 [ME]([https://za.nder.click/])
+🌐 **[ME]([https://za.nder.click/])**
 
 ## My firm
 
@@ -45,7 +45,7 @@ specific about what you need. I read everything myself.
 
 | | |
 | --- | --- |
-| Website | [landonboggs.com](https://landonboggs.com) | (done atm)
+| My Site | https://za.nder.click/ |
 | Fledge | [landon@fledgesoftware.com](mailto:landon@fledgesoftware.com) |
 | Email | [hello@landonboggs.com](mailto:hello@landonboggs.com) |
 | Sponsor | [GitHub Sponsors](https://github.com/sponsors/ZanderOfficial) |
