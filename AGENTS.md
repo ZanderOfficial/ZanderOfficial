@@ -74,6 +74,17 @@ If an issue needs "and" in its title, split it.
 
 *def. "worker subagents" = sonnet 5.6 on medium (cloud), Availible qwen models (locally)*
 
+### Branches
+
+- Merge with `{"Do":"squash","delete_branch_after_merge":true}`.
+- After a merge, start new work on a new branch from `main`.
+- PRs target `main` only; never stack them.
+- One task, one branch, one agent.
+- Update a branch from `main` before you push it.
+- Push only branches meant for a PR; keep WIP and test branches local.
+- Keep old work as `archive/<name>` tags, not branches.
+- End each task by listing your pushed branches and their state.
+
 ### Implement
 
 - Work with zan on outisde connections that need to be made
@@ -81,7 +92,6 @@ If an issue needs "and" in its title, split it.
 ### Cleaning
 
 - After posting a PR propose to clean-up after yourself and any subagents from the disk worked in. Folders, files, and worktrees that you created for development are okay for you to delete.
-- Branches must be pruned after merging into main.
 
 ### Completion
 
@@ -155,7 +165,7 @@ Explain what you want to do and why, then wait for a yes. No "dry run" that perf
 - Commit.
 - Add a remote, push `main` or an unassigned branch, or open a pull request.
 - Force-push or rewrite shared history (rebase, amend, filter-branch).
-- Delete a branch or tag.
+- Delete a branch or tag (except your own merged PR's branch).
 - Merge an implementation branch.
 - Commit directly to a protected branch, or merge your own pull request.
 
